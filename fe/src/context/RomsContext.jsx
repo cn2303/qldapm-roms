@@ -14,7 +14,7 @@ import { resolveDishImage } from '../utils/dishImages';
 const RomsContext = createContext(null);
 
 const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL || 'http://localhost:8080/api/v1';
+  import.meta.env.VITE_API_BASE_URL || 'https://qldapm-roms.onrender.com/api/v1';
 
 const SESSION_TOKEN_KEY = 'roms_access_token';
 const SESSION_USER_KEY = 'roms_current_user';
